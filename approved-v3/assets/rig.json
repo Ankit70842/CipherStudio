@@ -1,0 +1,236 @@
+{
+  "canvas": [
+    540,
+    960
+  ],
+  "fps": 24,
+  "duration": 5,
+  "hierarchy": {
+    "pelvis": [
+      "root",
+      105,
+      65,
+      [
+        0.5,
+        0.22
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "thigh_R": [
+      "root",
+      43,
+      111,
+      [
+        0.5,
+        0.09
+      ],
+      [
+        -26,
+        25
+      ]
+    ],
+    "thigh_L": [
+      "root",
+      43,
+      111,
+      [
+        0.5,
+        0.09
+      ],
+      [
+        26,
+        25
+      ]
+    ],
+    "shin_R": [
+      "thigh_R",
+      33,
+      95,
+      [
+        0.5,
+        0.08
+      ],
+      [
+        -4,
+        94
+      ]
+    ],
+    "shin_L": [
+      "thigh_L",
+      33,
+      95,
+      [
+        0.5,
+        0.08
+      ],
+      [
+        4,
+        94
+      ]
+    ],
+    "shoe_R": [
+      "shin_R",
+      55,
+      44,
+      [
+        0.5,
+        0.24
+      ],
+      [
+        0,
+        82
+      ]
+    ],
+    "shoe_L": [
+      "shin_L",
+      55,
+      44,
+      [
+        0.5,
+        0.24
+      ],
+      [
+        0,
+        82
+      ]
+    ],
+    "torso": [
+      "root",
+      108,
+      139,
+      [
+        0.5,
+        0.94
+      ],
+      [
+        0,
+        -3
+      ]
+    ],
+    "upper_R": [
+      "torso",
+      48,
+      94,
+      [
+        0.556,
+        0.17
+      ],
+      [
+        -45,
+        -113
+      ]
+    ],
+    "upper_L": [
+      "torso",
+      48,
+      94,
+      [
+        0.426,
+        0.17
+      ],
+      [
+        45,
+        -113
+      ]
+    ],
+    "forearm_R": [
+      "upper_R",
+      30,
+      77,
+      [
+        0.565,
+        0.1
+      ],
+      [
+        -12.192,
+        68.62
+      ]
+    ],
+    "forearm_L": [
+      "upper_L",
+      30,
+      77,
+      [
+        0.429,
+        0.1
+      ],
+      [
+        13.008,
+        68.62
+      ]
+    ],
+    "hand_R": [
+      "forearm_R",
+      28,
+      37,
+      [
+        0.464,
+        0.1
+      ],
+      [
+        -4.38,
+        61.6
+      ]
+    ],
+    "hand_L": [
+      "forearm_L",
+      28,
+      37,
+      [
+        0.555,
+        0.1
+      ],
+      [
+        4.08,
+        61.6
+      ]
+    ],
+    "head": [
+      "torso",
+      157,
+      173,
+      [
+        0.5,
+        0.94
+      ],
+      [
+        0,
+        -127
+      ]
+    ]
+  },
+  "draw_order": [
+    "thigh_R",
+    "thigh_L",
+    "shin_R",
+    "shin_L",
+    "shoe_R",
+    "shoe_L",
+    "pelvis",
+    "upper_R",
+    "upper_L",
+    "forearm_R",
+    "forearm_L",
+    "hand_R",
+    "hand_L",
+    "torso",
+    "head",
+    "eyes"
+  ],
+  "pointing_hand": {
+    "size": [
+      55,
+      31
+    ],
+    "anchor": [
+      0.1,
+      0.51
+    ],
+    "rotation": 90
+  },
+  "units": "pixels; positive y downward",
+  "provenance": "Unchanged simplified v2 artwork; pivots measured on visible limb silhouettes. Opposite leg parts mirrored. Not extracted original source layers."
+}
